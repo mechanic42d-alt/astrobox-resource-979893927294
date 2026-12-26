@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "听筒悬在纸面上，亮黄电话线绕过灰色拨盘。错落的大数字之间，一道闪电把小时和分钟隔开。\n\n上排读小时，下排读分钟，时制跟随系统。听筒下方依次显示英文星期和月日，拨号盘中央显示剩余电量。息屏保留轮廓数字和闪电。",
+    "icon" : "media/icon.png",
+    "id" : "979893927294",
+    "name" : "时间来电",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
